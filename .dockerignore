@@ -1,0 +1,14 @@
+node_modules
+.next
+generated
+out
+build
+dist
+coverage
+data
+.env
+.env.local
+.env.*.local
+.git
+*.log
+.DS_Store
